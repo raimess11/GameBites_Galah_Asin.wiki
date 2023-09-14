@@ -1,4 +1,3 @@
-# Game Design Document - Galah Asin [Game Bites : Sport Arcade]
 contain high concept, mechanics, and dynamics.
 
 ## High Concept Statement
