@@ -19,3 +19,10 @@ Galah Asin is a top down strategy-based game where players is a striker who need
    3. terdapat score boarding.
    4. once play gameplay.
 
+# Solution
+## Gobak-Sodor requirement
+game memiliki 2 actor yang menginterpretasikan sebagai pemain A.K.A Striker dan Defender. dengan keteranga sebagai berikut
+### 1. Striker
+Striker adalah actor yang digerakan oleh player untuk menyelesaikan permainan.
+### 2. Defender
+Defender adalah actor yang digerakan oleh komputer, meliliki pergerakan terbatas pada sumbu tertentu.
