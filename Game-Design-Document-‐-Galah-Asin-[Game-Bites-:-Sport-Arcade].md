@@ -1,5 +1,6 @@
 contain high concept, mechanics, and dynamics.
 
+# Conceptual Design
 ## High Concept Statement
 Galah Asin is a top down strategy-based game where players is a striker who need to reach the finish goal while avoiding its defender. The game is set in a 2 square width and a height of a customized amount of square. Each square is defended by 1 or 2 defenders who can only move in a set line which is the side square. The player must pierce through the defenders line and reach to the finish goal.
 
@@ -18,10 +19,3 @@ Galah Asin is a top down strategy-based game where players is a striker who need
    3. terdapat score boarding.
    4. once play gameplay.
 
-## Key 1 - Topic Goals 1
-1. 
-
-## Key 2 - Topic Goals 2
-1.
-
-## Mechanics
