@@ -33,6 +33,8 @@ merupakan sumbu gerak dari Defender untuk menghalangi pergerakan Striker
 ### Wall
 Merupakan Boundary dari permainan, memberikan bentuk pada area permainan.
 ### Checkpoint
+Dapat berupa finish line maupun start poin dari permainan, dan meripakan satu faktor dalam perhitungan skor
 ### Score Board
+menampilkan riwayat dari permainan, berdasarkan banyak skor yang didapatkan
 
 Mekanik
