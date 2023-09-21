@@ -26,3 +26,13 @@ game memiliki 2 actor yang menginterpretasikan sebagai pemain A.K.A Striker dan 
 Striker adalah actor yang digerakan oleh player untuk menyelesaikan permainan.
 ### 2. Defender
 Defender adalah actor yang digerakan oleh komputer, meliliki pergerakan terbatas pada sumbu tertentu.
+### ...
+terdapat constrain lain untuk mendukung variasi dari permainan
+### Axis Line
+merupakan sumbu gerak dari Defender untuk menghalangi pergerakan Striker
+### Wall
+Merupakan Boundary dari permainan, memberikan bentuk pada area permainan.
+### Checkpoint
+### Score Board
+
+Mekanik
