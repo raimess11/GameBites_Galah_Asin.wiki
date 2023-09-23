@@ -37,4 +37,6 @@ Dapat berupa finish line maupun start poin dari permainan, dan meripakan satu fa
 ### Score Board
 menampilkan riwayat dari permainan, berdasarkan banyak skor yang didapatkan
 
-Mekanik
+## Mekanik
+untuk mendukung requirement di atas, dikembangkan fitur fitur yang dapat digunakan player untuk menyelesaikan game, sebagai berikut.
+### 4d movement, player bisa bergerak ke 4 arah, kanan-kiri, atas-bawah.
