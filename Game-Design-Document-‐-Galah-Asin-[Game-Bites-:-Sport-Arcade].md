@@ -39,4 +39,14 @@ menampilkan riwayat dari permainan, berdasarkan banyak skor yang didapatkan
 
 ## Mekanik
 untuk mendukung requirement di atas, dikembangkan fitur fitur yang dapat digunakan player untuk menyelesaikan game, sebagai berikut.
-### 4d movement, player bisa bergerak ke 4 arah, kanan-kiri, atas-bawah.
+### 4d movement
+player dapat bergerak ke 4 arah, kanan-kiri & atas-bawah.
+
+## Dynamik
+supaya game tidak membosankan seiring berjalan waktu dan peningkatan kemampuan player, kesulitan level akan ditingkatkan secara pertahab dengan cara meningkatkatkan kesulitan level berdasarkan kemampuan dan komponent dynamik sebagai berikut:
+### durability
+ketahanan player terhadap lama gameplay.
+### complexity
+tingkat kerumitan level yang menguji kemampuan problem solves player.
+### agility
+kelincahan dalam menyelesaikan level dan menghindari defender
