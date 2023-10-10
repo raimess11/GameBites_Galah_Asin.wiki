@@ -41,6 +41,10 @@ menampilkan riwayat dari permainan, berdasarkan banyak skor yang didapatkan
 untuk mendukung requirement di atas, dikembangkan fitur fitur yang dapat digunakan player untuk menyelesaikan game, sebagai berikut.
 ### 4d movement
 player dapat bergerak ke 4 arah, kanan-kiri & atas-bawah.
+### dash
+player dapat melakukan percepatan dalam waktu singkat, memberikan nya sebuah gerakan yang cepat dalam waktu singkat. dash membutuhkan cooldown untuk melakukan dash legi
+### bounch
+memantulkan pergerakan player ketik memiliki momentum dengan besar tertentu.
 
 ## Dynamik
 supaya game tidak membosankan seiring berjalan waktu dan peningkatan kemampuan player, kesulitan level akan ditingkatkan secara pertahab dengan cara meningkatkatkan kesulitan level berdasarkan kemampuan dan komponent dynamik sebagai berikut:
@@ -52,6 +56,7 @@ ketahanan player terhadap lama gameplay. Cara mengeksekusian komponen dynamik in
 tingkat kerumitan level yang menguji kemampuan problem solves player. Cara mengeksekusian komponen dynamik ini adalah sebagai berikut:
 - penambahan defender; jumlah defender per-area level.
 - variasi axis line; perubahan pola axis menjadi bentuk yang lebih complex.
+- variasi wall; blok wall menciptakan area level dengan bentuk lebih komplex, mempersempit solusi untuk menyelesaikan permainan.
 ### agility
 kelincahan dalam menyelesaikan level dan menghindari defender. Cara mengeksekusian komponen dynamik ini adalah sebagai berikut:
 - penambahan kecepatan terhadap defender; faktor kelincahan defender dalam menghadang, kecepatan bergerak, serta respon defender terhadap pergerakan player.
