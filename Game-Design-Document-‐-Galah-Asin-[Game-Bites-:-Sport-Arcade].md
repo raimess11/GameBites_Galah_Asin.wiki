@@ -46,12 +46,13 @@ player dapat bergerak ke 4 arah, kanan-kiri & atas-bawah.
 supaya game tidak membosankan seiring berjalan waktu dan peningkatan kemampuan player, kesulitan level akan ditingkatkan secara pertahab dengan cara meningkatkatkan kesulitan level berdasarkan kemampuan dan komponent dynamik sebagai berikut:
 ### durability
 ketahanan player terhadap lama gameplay. Cara mengeksekusian komponen dynamik ini adalah sebagai berikut:
-- penambahan panjang level
-- time limit pada saat akselerasi
+- penambahan panjang level; faktor jarak yang perlu di tempuh player dari start menuju finis.
+- slow progress level; faktor rintangan yang menghambat progress player.
 ### complexity
 tingkat kerumitan level yang menguji kemampuan problem solves player. Cara mengeksekusian komponen dynamik ini adalah sebagai berikut:
-- penambahan defender
+- penambahan defender; jumlah defender per-area level.
+- variasi axis line; perubahan pola axis menjadi bentuk yang lebih complex.
 ### agility
 kelincahan dalam menyelesaikan level dan menghindari defender. Cara mengeksekusian komponen dynamik ini adalah sebagai berikut:
-- penambahan kecepatan terhadap defender
-- time limit dalam suatu level
+- penambahan kecepatan terhadap defender; faktor kelincahan defender dalam menghadang, kecepatan bergerak, serta respon defender terhadap pergerakan player.
+- time limit dalam suatu level; pembatasan terhadap gameplay player, menuntuk untuk player menyelesaikan level secepat mungkin
